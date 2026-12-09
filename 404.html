@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Abrir</title>
+</head>
+<body>
+  <a id="l">Abrir</a>
+  <script>
+    const m = {
+      "1": "https://my3cloud.com/e/hdvsebl4682i",
+      "2": "https://my3cloud.com/e/vevy91wkxfeq"
+    };
+    const k = location.pathname.replace(/^\/+|\/+$/g, "").split("/").pop();
+    const u = m[k];
+    if (u) {
+      document.getElementById("l").href = u;
+      location.replace(u);
+    }
+  </script>
+</body>
+</html>
